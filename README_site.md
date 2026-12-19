@@ -12,6 +12,10 @@
 
 Все изображения в `public/assets` получены из публичного preview 2026-12-18. Юридические права на коммерческое использование материалов Lovable отдельно не подтверждались.
 
+## Release
+
+Production release is tracked through the GitHub pull request for `release/fit-fuel-hub`.
+
 ## Run
 
 ```bash
